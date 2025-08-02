@@ -1,0 +1,81 @@
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\bin\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\bin\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Splash.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Properties.Resources.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csproj.GenerateResource.Cache
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Login.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Accessories.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.home.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Mobiles.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Selling.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csprojResolveAssemblyReference.cache
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Accessories.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.home.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Login.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Mobiles.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Selling.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Splash.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Properties.Resources.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csproj.GenerateResource.Cache
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csprojResolveAssemblyReference.cache
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Accessories.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.home.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Login.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Mobiles.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Selling.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Splash.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Properties.Resources.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csproj.GenerateResource.Cache
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.exe
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.pdb
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csprojResolveAssemblyReference.cache
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Accessories.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.home.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Login.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Mobiles.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Selling.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Splash.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Properties.Resources.resources
+C:\Users\HUAWEI\Desktop\Rizni\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csproj.GenerateResource.Cache
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.exe
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.pdb
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csprojResolveAssemblyReference.cache
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Accessories.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.home.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Login.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Mobiles.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Selling.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Splash.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Properties.Resources.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csproj.GenerateResource.Cache
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Report.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.exe
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\bin\Debug\Mobile Shop Management.pdb
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csprojResolveAssemblyReference.cache
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Accessories.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.home.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Login.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Mobiles.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Report.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Selling.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Splash.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile_Shop_Management.Properties.Resources.resources
+C:\Users\Gimha\OneDrive\Desktop\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.csproj.GenerateResource.Cache
+E:\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.exe
+E:\MobileShopManagementSystem\Mobile Shop Management System\Mobile Shop Management - Copy - Copy - Copy - Copy\Mobile Shop Management\obj\x86\Debug\Mobile Shop Management.pdb
